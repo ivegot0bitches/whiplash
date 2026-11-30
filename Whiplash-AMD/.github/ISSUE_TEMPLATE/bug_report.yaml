@@ -1,0 +1,90 @@
+name: Problem report
+about: A crash, a wrong picture, missing sound, or a slowdown
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Fill in the hardware fields even if they seem unrelated. The same build behaves differently per card, driver and operating system, so a report without them usually cannot be acted on.
+  - type: dropdown
+    id: vendor
+    attributes:
+      label: GPU vendor
+      options:
+        - AMD
+        - NVIDIA
+        - Intel
+    validations:
+      required: true
+  - type: input
+    id: gpu
+    attributes:
+      label: GPU model and memory
+      placeholder: RX 9070 XT, 16 GB
+    validations:
+      required: true
+  - type: input
+    id: driver
+    attributes:
+      label: GPU driver version
+      placeholder: "32.0.32029.2010"
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: CPU and RAM
+      placeholder: Ryzen 7 7800X3D, 32 GB
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating system
+      description: On Windows, the version and build (`winver` shows it). On Linux, the distribution and the Wine or Proton version.
+      placeholder: Windows 11 23H2, build 22631
+    validations:
+      required: true
+  - type: input
+    id: commit
+    attributes:
+      label: Commit
+      description: Output of `git rev-parse --short HEAD` in the checkout you built.
+      placeholder: cd8dfc0
+    validations:
+      required: true
+  - type: textarea
+    id: launch
+    attributes:
+      label: How you started it
+      description: The command or script, the build profile, and every `VICTORY_*` switch you set.
+      render: text
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where it happens
+      description: Leave empty if it is not tied to a place or moment in the game, such as a build error or a crash at start.
+      placeholder: Open world, driving into a new area, about 8 minutes in
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you saw, and what you expected instead. Say whether it happens every time.
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: The last lines of the log, including the most recent `fps, ms/frame` line and any error or warning near the end.
+      render: text
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you submit
+      options:
+        - label: I searched the open issues for the same problem.
+          required: true
+        - label: Nothing from the game is attached or pasted here (see docs/asset-policy.md).
+          required: true

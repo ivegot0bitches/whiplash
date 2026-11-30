@@ -1,0 +1,48 @@
+name: Work item
+about: Something to build, port or fix. Open or claim one before you start, so two people do not do the same work
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Assign yourself when you start on it, or say so in a comment. If you stop, unassign yourself and note how far you got.
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: One or two sentences on what changes and why it is worth doing.
+    validations:
+      required: true
+  - type: dropdown
+    id: applies
+    attributes:
+      label: Applies to
+      options:
+        - Shared (all cards)
+        - AMD only
+        - NVIDIA only
+        - Intel only
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: The crates and files you expect to touch, and what is deliberately left out.
+      placeholder: |
+        victory-hle only: modules/audio.rs, modules/dstorage.rs
+        No GPU or shader code
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: If this brings over existing work, the fork and commit it comes from.
+      placeholder: Nvidia main (519b2b3)
+  - type: textarea
+    id: done
+    attributes:
+      label: How we will know it worked
+      description: The test, the benchmark number, or the behaviour that shows it is done, and on which cards it has to be checked.
+    validations:
+      required: true

@@ -1,0 +1,14 @@
+C:\Users\Omary\Downloads\Whiplash\Whiplash-NVIDIA\target\release\deps\serde-1b13b474d34636c2.d: C:\Users\Omary\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\lib.rs C:\Users\Omary\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\integer128.rs C:\Users\Omary\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\mod.rs C:\Users\Omary\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\de.rs C:\Users\Omary\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\ser.rs C:\Users\Omary\Downloads\Whiplash\Whiplash-NVIDIA\target\release\build\serde-6987ed243132a3a2\out/private.rs
+
+C:\Users\Omary\Downloads\Whiplash\Whiplash-NVIDIA\target\release\deps\libserde-1b13b474d34636c2.rlib: C:\Users\Omary\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\lib.rs C:\Users\Omary\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\integer128.rs C:\Users\Omary\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\mod.rs C:\Users\Omary\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\de.rs C:\Users\Omary\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\ser.rs C:\Users\Omary\Downloads\Whiplash\Whiplash-NVIDIA\target\release\build\serde-6987ed243132a3a2\out/private.rs
+
+C:\Users\Omary\Downloads\Whiplash\Whiplash-NVIDIA\target\release\deps\libserde-1b13b474d34636c2.rmeta: C:\Users\Omary\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\lib.rs C:\Users\Omary\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\integer128.rs C:\Users\Omary\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\mod.rs C:\Users\Omary\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\de.rs C:\Users\Omary\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\ser.rs C:\Users\Omary\Downloads\Whiplash\Whiplash-NVIDIA\target\release\build\serde-6987ed243132a3a2\out/private.rs
+
+C:\Users\Omary\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\lib.rs:
+C:\Users\Omary\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\integer128.rs:
+C:\Users\Omary\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\mod.rs:
+C:\Users\Omary\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\de.rs:
+C:\Users\Omary\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\ser.rs:
+C:\Users\Omary\Downloads\Whiplash\Whiplash-NVIDIA\target\release\build\serde-6987ed243132a3a2\out/private.rs:
+
+# env-dep:OUT_DIR=C:\\Users\\Omary\\Downloads\\Whiplash\\Whiplash-NVIDIA\\target\\release\\build\\serde-6987ed243132a3a2\\out

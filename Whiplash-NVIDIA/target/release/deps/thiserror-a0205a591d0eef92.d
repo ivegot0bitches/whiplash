@@ -1,0 +1,14 @@
+C:\Users\Omary\Downloads\Whiplash\Whiplash-NVIDIA\target\release\deps\thiserror-a0205a591d0eef92.d: C:\Users\Omary\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\lib.rs C:\Users\Omary\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\aserror.rs C:\Users\Omary\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\display.rs C:\Users\Omary\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\var.rs C:\Users\Omary\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\private.rs C:\Users\Omary\Downloads\Whiplash\Whiplash-NVIDIA\target\release\build\thiserror-bfeddd32d3220f1b\out/private.rs
+
+C:\Users\Omary\Downloads\Whiplash\Whiplash-NVIDIA\target\release\deps\libthiserror-a0205a591d0eef92.rlib: C:\Users\Omary\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\lib.rs C:\Users\Omary\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\aserror.rs C:\Users\Omary\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\display.rs C:\Users\Omary\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\var.rs C:\Users\Omary\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\private.rs C:\Users\Omary\Downloads\Whiplash\Whiplash-NVIDIA\target\release\build\thiserror-bfeddd32d3220f1b\out/private.rs
+
+C:\Users\Omary\Downloads\Whiplash\Whiplash-NVIDIA\target\release\deps\libthiserror-a0205a591d0eef92.rmeta: C:\Users\Omary\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\lib.rs C:\Users\Omary\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\aserror.rs C:\Users\Omary\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\display.rs C:\Users\Omary\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\var.rs C:\Users\Omary\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\private.rs C:\Users\Omary\Downloads\Whiplash\Whiplash-NVIDIA\target\release\build\thiserror-bfeddd32d3220f1b\out/private.rs
+
+C:\Users\Omary\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\lib.rs:
+C:\Users\Omary\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\aserror.rs:
+C:\Users\Omary\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\display.rs:
+C:\Users\Omary\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\var.rs:
+C:\Users\Omary\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\private.rs:
+C:\Users\Omary\Downloads\Whiplash\Whiplash-NVIDIA\target\release\build\thiserror-bfeddd32d3220f1b\out/private.rs:
+
+# env-dep:OUT_DIR=C:\\Users\\Omary\\Downloads\\Whiplash\\Whiplash-NVIDIA\\target\\release\\build\\thiserror-bfeddd32d3220f1b\\out
